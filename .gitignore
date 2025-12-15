@@ -1,0 +1,39 @@
+# Build artifacts
+out/
+*.o
+*.class
+*.gcda
+*.gcno
+
+# Test data (large generated files)
+data/*.txt
+# Keep checksums.txt for verification
+!data/checksums.txt
+
+# Results (regenerable)
+results/benchmark.csv
+results/charts/*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Claude Code plans
+.claude/
